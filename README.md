@@ -1,4 +1,4 @@
-# 🚲 US Bike-Share Usage Explorer
+﻿# 🚲 US Bike-Share Usage Explorer
 
 An **interactive command-line analytics tool** in Python that lets a user explore bike-share trips in **Chicago, New York City and Washington, D.C.**: when people ride, where they start and end, how long trips last, and who the riders are.
 
@@ -40,8 +40,8 @@ Trip data provided by **Motivate** for Chicago, New York City and Washington (fi
 ## How to run
 
 ```bash
-git clone https://github.com/nourhanshaaban233-hub/bikeshare-usage-analysis.git
-cd bikeshare-usage-analysis
+git clone https://github.com/nourhanshaaban233-hub/us-bikeshare-data-explorer.git
+cd us-bikeshare-data-explorer
 pip install pandas numpy jupyterlab
 jupyter lab "final 1.ipynb"
 ```
