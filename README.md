@@ -43,7 +43,7 @@ Trip data provided by **Motivate** for Chicago, New York City and Washington (fi
 git clone https://github.com/nourhanshaaban233-hub/us-bikeshare-data-explorer.git
 cd us-bikeshare-data-explorer
 pip install pandas numpy jupyterlab
-jupyter lab "final 1.ipynb"
+jupyter lab "notebooks/bikeshare_data_explorer.ipynb"
 ```
 
 *Project from the Udacity Data Analysis Nanodegree (2022).*
