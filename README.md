@@ -1,12 +1,42 @@
-﻿# 🚲 US Bike-Share Usage Explorer
+# 🚲 US Bike-Share Explorer
 
-An **interactive command-line analytics tool** in Python that lets a user explore bike-share trips in **Chicago, New York City and Washington, D.C.**: when people ride, where they start and end, how long trips last, and who the riders are.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" width="100%" alt="Weekday trips by hour, in three US cities. Weekday trips by hour. The two highest bars are 8 am and 5 pm. 900,000 trips, January to June 2017. 81% made by subscribers.">
+</picture>
 
-![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
-![Udacity](https://img.shields.io/badge/Udacity-Data%20Analysis%20Nanodegree-02B3E4)
+A small tool that answers questions about shared bikes in Chicago, New York City and Washington: when people ride, where, for how long, and who they are.
+
+- **Problem:** The trip files are large and hard to read by hand.
+- **What I did:** Built a question-and-answer tool in Python. You pick a city, a month and a day, and it shows the matching results.
+- **Result:** Across 900,000 trips, weekday riding peaks at 8 am and 5 pm, so people mainly use the bikes to go to work and back. Subscribers make 81% of the trips.
+
+**[Open the notebook](notebooks/bikeshare_data_explorer.ipynb)** · [Run it yourself](#how-to-run)
+
+*Python, pandas · Udacity Data Analysis Nanodegree, 2022*
 
 ---
+
+## Results in detail
+
+| City | Busiest hour | Average trip | Trips by subscribers |
+|---|---|---|---|
+| Chicago | 5 pm | 15.6 minutes | 80% |
+| New York City | 5 pm | 15.0 minutes | 90% |
+| Washington | 8 am | 20.6 minutes | 74% |
+
+Each file holds 300,000 trips from January to June 2017. On weekends the two peaks disappear and riding is highest around midday.
+
+## What you can ask
+
+| Question | Statistic |
+|---|---|
+| **When** do people ride? | Most common month, day of week and start hour |
+| **Where** do they ride? | Most popular start station, end station and start → end combination |
+| **How long** are trips? | Total and average trip duration |
+| **Who** rides? | Subscribers vs customers. Gender and birth-year statistics where the city records them (not in Washington) |
+
+The user can filter by **month**, **day**, **both** or **none**. Input is validated, and the raw data can be paged through on request.
 
 ## How it works
 
@@ -37,20 +67,9 @@ flowchart LR
     class G c6
 ```
 
-## What it reports
-
-| Question | Statistic |
-|---|---|
-| **When** do people ride? | Most common month, day of week and start hour |
-| **Where** do they ride? | Most popular start station, end station and start → end combination |
-| **How long** are trips? | Total and average trip duration |
-| **Who** rides? | Subscribers vs customers. Gender and birth-year statistics where the city records them (not in Washington) |
-
-The user can filter by **month**, **day**, **both** or **none**. Input is validated, and the raw data can be paged through on request.
-
 ## Data
 
-Trip data provided by **Motivate** for Chicago, New York City and Washington (first half of 2017). The CSV files are too large for GitHub: [download the zipped data](https://drive.google.com/file/d/1Ubvu-GGapKUqXlmFNh6cjgYCthCkN1XP/view) and place `chicago.csv`, `new_york_city.csv` and `washington.csv` next to the notebook. Then update the paths in the loading cell.
+Trip data provided by **Motivate** for Chicago, New York City and Washington (first half of 2017). The course gave a cleaned sample of 300,000 trips per city. The files are too large for GitHub. The original trips are public: [Chicago](https://divvybikes.com/system-data), [New York City](https://citibikenyc.com/system-data) and [Washington](https://capitalbikeshare.com/system-data). Save them with the same column names as the notebook, and place `chicago.csv`, `new_york_city.csv` and `washington.csv` next to the notebook. Then update the paths in the loading cell.
 
 ## How to run
 
@@ -61,8 +80,7 @@ pip install pandas numpy jupyterlab
 jupyter lab "notebooks/bikeshare_data_explorer.ipynb"
 ```
 
-*Project from the Udacity Data Analysis Nanodegree (2022).*
 
 ---
 
-**Nourhan Aly El-Deweek** · [LinkedIn](https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221)
+**Nourhan Aly El-Deweek** · [LinkedIn](https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221) · [More projects](https://github.com/nourhanshaaban233-hub)
