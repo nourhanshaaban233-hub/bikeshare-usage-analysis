@@ -1,9 +1,11 @@
 # 🚲 US Bike-Share Explorer
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" width="100%" alt="Weekday trips by hour, in three US cities. Weekday trips by hour. The two highest bars are 8 am and 5 pm. 900,000 trips, January to June 2017. 81% made by subscribers.">
+  <img src="assets/overview-light.svg" width="480" alt="Weekday trips by hour, in three US cities. Weekday trips by hour. The two highest bars are 8 am and 5 pm. 900,000 trips, January to June 2017. 81% made by subscribers.">
 </picture>
+</p>
 
 A small tool that answers questions about shared bikes in Chicago, New York City and Washington: when people ride, where, for how long, and who they are.
 
